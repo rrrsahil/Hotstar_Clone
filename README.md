@@ -7,6 +7,7 @@ A responsive, dark-mode **Disney+ Hotstar Web Application** clone featuring a cl
 ## Table of Contents
 
 - [Overview](#overview)
+- [Live Demo](#live-demo)
 - [Screenshot](#screenshot)
 - [Features](#features)
 - [Content Categories](#content-categories)
@@ -24,6 +25,12 @@ A responsive, dark-mode **Disney+ Hotstar Web Application** clone featuring a cl
 **Disney+ Hotstar Clone** separates structure (`index.html`), presentation (`css/styles.css`), interactive behavior (`js/script.js`), and media assets (`assets/images/`, `assets/videos/`) into a clean, maintainable static web architecture.
 
 Every interaction—carousel navigation, studio video previews, real-time movie filtering, watchlist updates, and login modal handling—runs instantaneously on the client side with zero page reloads.
+
+---
+
+## Live Demo
+
+- **Live Link:** [Visit Hotstar Clone Live](https://your-live-demo-link.com) <!-- Replace with your deployed URL -->
 
 ---
 
