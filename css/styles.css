@@ -177,11 +177,11 @@ body {
 /* Hero Carousel */
 .carousel-container {
   position: relative;
-  width: 100%;
-  height: 450px;
-  padding: 20px 4%;
+  width: 92%;
+  height: 410px;
+  margin: 100px auto 16px;
+  border-radius: 8px;
   overflow: hidden;
-  margin-top: 80px;
 }
 
 .carousel {
@@ -197,7 +197,6 @@ body {
   height: 100%;
   position: relative;
   background: #030b17;
-  border-radius: 8px;
   overflow: hidden;
 }
 
@@ -268,11 +267,11 @@ body {
 }
 
 .carousel-prev {
-  left: 5%;
+  left: 12px;
 }
 
 .carousel-next {
-  right: 5%;
+  right: 12px;
 }
 
 .carousel-nav img {
@@ -282,7 +281,7 @@ body {
 
 .carousel-dots {
   position: absolute;
-  bottom: 30px;
+  bottom: 16px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
